@@ -30,7 +30,7 @@ crate-type = ["rlib", "cdylib", "staticlib"]
 [dependencies]
 
 [dev-dependencies]
-wide = "=1.7.1"
+wide = "=1.8.0"
 
 [[bench]]
 name = "runtime"
